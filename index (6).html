@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POISON JAR</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>:root{color-scheme:light;--bg:#eaf0ec;--ink:#17211d;--muted:#46564e;--line:#9fb0a6;--link:#54267f;--panel:#17211d}
+body{background:var(--bg)}body{margin:0}a{color:var(--link)}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;line-height:1.05}p{margin:0}
+html{scroll-behavior:smooth}
+.doodles{max-width:1120px;margin:auto;padding:18px 24px 0;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.doodles svg{max-width:13%;overflow:visible;animation:bob 6s ease-in-out infinite alternate}
+.doodles svg:nth-child(even){animation-direction:alternate-reverse}
+.doodles path{stroke-dasharray:1 2;animation:draw 1.3s ease-out both}
+.under{display:block;width:min(300px,70%);height:18px}.under path{stroke-dasharray:1 2;animation:draw 1.1s .5s ease-out both}
+@media(max-width:600px){.doodles .wide{display:none}.doodles svg{max-width:20%}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes bob{from{translate:0 -3px}to{translate:0 4px}}
+@keyframes rise{from{opacity:0;translate:0 16px}}
+@keyframes drop{from{opacity:0;translate:0 -46px}}
+a[style*="border-radius:8px"],button{transition:translate .2s ease,box-shadow .2s ease,border-color .2s ease}
+a[style*="border-radius:8px"]:hover,button:hover:not(:disabled){translate:0 -2px;box-shadow:0 6px 16px rgba(84,38,127,.22)}
+header .under{margin-top:-16px}
+header>div{animation:rise .7s ease-out both}
+figure p{animation:drop .6s cubic-bezier(.3,1.4,.5,1) both}
+figure div p:nth-of-type(1){animation-delay:.5s}figure div p:nth-of-type(2){animation-delay:.8s}figure div p:nth-of-type(3){animation-delay:1.1s}figure>p{animation:rise .7s 1.6s ease-out both}
+@supports(animation-timeline:view()){main>section{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div style="background:var(--bg);color:var(--ink);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;font-size:18px;line-height:1.55">
+<div class="doodles" aria-hidden="true"><svg class="" width="74" height="37" viewBox="0 0 64 32" fill="none" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0s,1.4s" d="M3 20C10 6 17 6 22 17S35 28 41 15 54 5 61 13"/></svg><svg class="" width="52" height="26" viewBox="0 0 64 32" fill="none" stroke="#79c98a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.15s,1.5499999999999998s" d="M6 24L16 9M27 26L35 10M47 24L57 12"/></svg><svg class="" width="70" height="35" viewBox="0 0 64 32" fill="none" stroke="#62b8e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.3s,1.7s" d="M3 24C18 25 34 17 33 8 32 1 22 4 24 14c3 13 22 13 37 2"/></svg><svg class="wide" width="56" height="28" viewBox="0 0 64 32" fill="none" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.45s,1.8499999999999999s" d="M4 23L15 9 25 23 36 9 47 23 59 10"/></svg><svg class="wide" width="62" height="31" viewBox="0 0 64 32" fill="none" stroke="#79c98a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.6s,2.0s" d="M3 20C10 6 17 6 22 17S35 28 41 15 54 5 61 13"/></svg><svg class="wide" width="50" height="25" viewBox="0 0 64 32" fill="none" stroke="#62b8e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.75s,2.15s" d="M6 24L16 9M27 26L35 10M47 24L57 12"/></svg><svg class="" width="60" height="30" viewBox="0 0 64 32" fill="none" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" style="animation-delay:0.9s,2.3s" d="M3 24C18 25 34 17 33 8 32 1 22 4 24 14c3 13 22 13 37 2"/></svg></div>
+<main style="max-width:1120px;margin:0 auto;padding:32px 24px 80px;display:flex;flex-direction:column;gap:88px">
+
+<header style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:32px">
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:24px">
+<p style="font-weight:700">POISON JAR</p>
+<h1 style="font-size:clamp(2.8rem,6vw,4.8rem);font-weight:800;letter-spacing:-.02em">Make the AIs argue before you build</h1><svg class="under" aria-hidden="true" viewBox="0 0 300 18" preserveAspectRatio="none" fill="none" stroke="#8b5cf6" stroke-width="5" stroke-linecap="round"><path pathLength="1" d="M4 12C70 3 150 4 214 8S280 11 296 5"/></svg>
+<p style="font-size:21px;max-width:34em">Describe an app or website. Two or three models pitch ideas, challenge each other and score the proposals. Weak ideas go in the poison jar; the strongest ideas inform the build.</p>
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+<a href="POISON_JAR_v14_0.html" style="background:#54267f;color:#fff;display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px">Open POISON JAR</a>
+<a href="#start" style="display:inline-block;padding:12px 0">Get your keys ready first</a>
+</div>
+<p style="font-size:16px;color:var(--muted)">Debaters can run on free tiers. An OpenAI key is optional and paid.</p>
+</div>
+<figure style="flex:1 1 340px;margin:0;display:flex;flex-direction:column;align-items:center">
+<div aria-hidden="true" style="width:190px;height:30px;background:var(--ink);border-radius:8px"></div>
+<div style="width:100%;max-width:380px;box-sizing:border-box;border:6px solid var(--ink);border-radius:48px 48px 72px 72px;background:#d9f36b;color:#17211d;padding:36px 24px 44px;display:flex;flex-direction:column;gap:16px">
+<h2 style="font-size:28px">The poison jar</h2>
+<p style="background:#fff;color:#17211d;border-radius:6px;padding:10px 14px;transform:rotate(-3deg)"><strong>Out:</strong> <s>Add a chatbot to everything</s></p>
+<p style="background:#fff;color:#17211d;border-radius:6px;padding:10px 14px;transform:rotate(2deg)"><strong>Out:</strong> <s>Require sign-up before first use</s></p>
+<p style="background:#fff;color:#17211d;border-radius:6px;padding:10px 14px;transform:rotate(-1deg)"><strong>Out:</strong> <s>Rebuild it with a custom server</s></p>
+</div>
+<p style="margin-top:16px;width:100%;max-width:380px;box-sizing:border-box;background:#54267f;color:#fff;border-radius:8px;padding:14px 18px"><strong>Built:</strong> A to-do list with due dates that works on phones</p>
+<figcaption style="padding-top:12px;font-size:16px;color:var(--muted)">Example of one debate’s outcome</figcaption>
+</figure>
+</header>
+
+<section id="rounds" style="display:flex;flex-direction:column;gap:24px">
+<h2 style="font-size:40px">How a round works</h2>
+<ol style="margin:0;padding:0 0 0 1.4em;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 48px">
+<li><strong>Pitch.</strong> Each debater proposes ideas for your brief.</li>
+<li><strong>Challenge.</strong> They criticise each other’s ideas and improve their own.</li>
+<li><strong>Score.</strong> Peers rate every idea against the same five criteria.</li>
+<li><strong>Drop.</strong> The weakest go in the jar, once enough votes are in.</li>
+<li><strong>Build.</strong> Web builds get an automated smoke test at phone width.</li>
+</ol>
+<p>Choose 1 to 5 rounds (3 is recommended) and switch between each round’s version.</p>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;gap:48px">
+<div style="flex:1 1 300px;display:flex;flex-direction:column;gap:16px">
+<h2 style="font-size:40px">Scoring you can check</h2>
+<p>Every debater uses one rubric, and the totals are calculated in code. An optional judge’s scores stay separate and only break ties.</p>
+</div>
+<table aria-label="Scoring criteria and weights" style="flex:1 1 420px;border-collapse:collapse;text-align:left">
+<thead><tr><th scope="col" style="padding:10px 0;border-bottom:2px solid var(--ink)">Criterion</th><th scope="col" style="padding:10px 0;border-bottom:2px solid var(--ink);text-align:right">Weight</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px 0;border-bottom:1px solid var(--line)">Does it do what you asked?</td><td style="text-align:right;border-bottom:1px solid var(--line)">35%</td></tr>
+<tr><td style="padding:10px 0;border-bottom:1px solid var(--line)">Can it really be built?</td><td style="text-align:right;border-bottom:1px solid var(--line)">25%</td></tr>
+<tr><td style="padding:10px 0;border-bottom:1px solid var(--line)">Is it useful to people?</td><td style="text-align:right;border-bottom:1px solid var(--line)">20%</td></tr>
+<tr><td style="padding:10px 0;border-bottom:1px solid var(--line)">Is it distinctive?</td><td style="text-align:right;border-bottom:1px solid var(--line)">10%</td></tr>
+<tr><td style="padding:10px 0">Is it simple?</td><td style="text-align:right">10%</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="start" style="background:var(--panel);color:#eaf0ec;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:20px">
+<h2 style="font-size:40px">Set up your first debate</h2>
+<ul style="margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:12px">
+<li>Get an OpenRouter key for two debaters using free models.</li>
+<li>Add a Google AI Studio key for a Gemini debater.</li>
+<li>Optional: add a paid OpenAI key for an independent judge or a backup debater.</li>
+<li>Open POISON JAR, paste your keys, type what you want built and press <strong>Start debate</strong>.</li>
+</ul>
+<p>When it finishes, press <strong>Copy for Claude</strong> to get a final review.</p>
+<a href="POISON_JAR_v14_0.html" style="align-self:flex-start;background:#d9f36b;color:#17211d;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:8px">Open POISON JAR</a>
+<p style="font-size:16px;color:#c3d1c9">Keys stay in the open tab’s memory and are never saved to browser storage or exports. Don’t share confidential data on free tiers. A passed smoke test doesn’t prove every feature works, so try the result yourself.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
